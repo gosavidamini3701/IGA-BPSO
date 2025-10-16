@@ -46,5 +46,4 @@ Place the CSV file in the `data/` folder.
 
 ---
 
-## 📂 Project Structure
 
